@@ -6,7 +6,7 @@
 
 - 数据集
     * 图像数量：1342911张
-    * 类别标签：560个（[标签说明与各类图像数量]()）
+    * 类别标签：560个（[标签说明与各类图像数量](https://github.com/scihacker/ImageRetrieval/blob/master/data/synset.txt)）
     * 文件结构：560个类别文件夹，每个文件夹下只包含图像，文件名为1～N的JPEG图像
 - 图像特征要求
     * 来自全连接层（需测试不同全连接层特征的检索效果）
@@ -20,5 +20,10 @@
 
 ### 文档
 
-- [实验流程](/实验流程)
-- [子实验]()
+    实验流程是一个完整的步骤说明页面，而实验列表只按时间顺序列举了页面。
+
+- [实验流程](https://github.com/scihacker/ImageRetrieval/wiki/实验流程)
+- 实验列表
+    * [数据处理](https://github.com/scihacker/ImageRetrieval/wiki/数据处理)
+    * Pretrained网络实验
+    * [Finetune实验](https://github.com/scihacker/ImageRetrieval/wiki/Finetune实验)
