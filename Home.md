@@ -26,4 +26,4 @@
 - 实验列表
     * [数据处理](https://github.com/scihacker/ImageRetrieval/wiki/数据处理)
     * Pretrained网络实验
-    * [Finetune实验](https://github.com/scihacker/ImageRetrieval/wiki/Finetune实验)
+    * [Finetune实验](https://github.com/scihacker/ImageRetrieval/wiki/Finetune实验)
